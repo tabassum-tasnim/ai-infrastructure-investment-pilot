@@ -1,0 +1,16 @@
+{
+  "claims": 33,
+  "cases": 16,
+  "eligible_claims": 12,
+  "selected_financing_claims": 10,
+  "duplicate_eligible_claims": 2,
+  "known_disbursement_amount_claims": 0,
+  "by_currency_stage_scope": {
+    "USD|signed|enabling": 702,
+    "USD|announced|enabling": 40,
+    "ZAR|signed|enabling": 200,
+    "ZAR|announced|direct": 5400
+  },
+  "mixed_scope_amount_claims": 8,
+  "ceiling_only_claims": 3
+}
